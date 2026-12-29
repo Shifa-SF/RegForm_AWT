@@ -2,9 +2,9 @@ import java.awt.*;
 import java.awt.event.*;
 import javax.swing.JOptionPane;
 
-public class demo {
+public class RegForm{
 
-    demo() {
+    RegForm() {
 
         // Main Frame
         Frame f = new Frame("REGISTER FORM");
@@ -226,7 +226,7 @@ register.addActionListener(e -> {
 
     public static void main(String[] args) {
 
-        new demo();
+        new RegForm();
 
     }
 }
