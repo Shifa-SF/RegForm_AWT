@@ -10,8 +10,8 @@ A simple and user-friendly **Registration Form Desktop Application** developed u
 
 ### Validation
 <img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/010bd487-e2cf-45c5-8d31-c1924634b201" />
-<br>
-<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/8fdb7eaa-a45f-4e1d-ac72-a12962250a4a" />
+<br><br>
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/943791ee-67a8-4adf-8b91-9b5622119cea" />
 
 
 
