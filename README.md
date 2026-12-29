@@ -5,17 +5,17 @@ A simple and user-friendly **Registration Form Desktop Application** developed u
 ## 📸 Screenshots
 
 ### Registration Form
-![Registration Form](<img width="1916" height="1077" alt="image" src="https://github.com/user-attachments/assets/fd1a8ffe-26f8-4028-95fc-c62799f681cd" />)
+![Registration Form]<img width="1916" height="1077" alt="image" src="https://github.com/user-attachments/assets/fd1a8ffe-26f8-4028-95fc-c62799f681cd" />
 
 
 ### Validation
-![Form Validation](<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/010bd487-e2cf-45c5-8d31-c1924634b201" />)
+![Form Validation]<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/010bd487-e2cf-45c5-8d31-c1924634b201" />
 (<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/8fdb7eaa-a45f-4e1d-ac72-a12962250a4a" />)
 
 
 
 ### Registration Success
-![Registration Success](<img width="1912" height="1075" alt="image" src="https://github.com/user-attachments/assets/c24a2d91-1867-4abe-b138-7b0e9e5248dd" />)
+![Registration Success]<img width="1912" height="1075" alt="image" src="https://github.com/user-attachments/assets/c24a2d91-1867-4abe-b138-7b0e9e5248dd" />
 
 
 
@@ -62,7 +62,7 @@ Java-AWT-Registration-Form/
 1. Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Shifa-SF/RegForm_AWT
 ```
 
 2. Navigate to the project folder:
